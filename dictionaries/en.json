@@ -1,1 +1,15 @@
-{}
+{
+  "home": {
+    "title": "Swap & animated design showcase",
+    "description": "A polished front-end test task with animated sections and exchange flow."
+  },
+  "swap": {
+    "heading": "Swap widget",
+    "description": "A lightweight exchange interface for the task page."
+  },
+  "design": {
+    "heading": "Animated design showcase",
+    "description": "Motion-first cards and transitions for the layout task."
+  }
+}
+
